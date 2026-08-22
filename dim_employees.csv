@@ -1,0 +1,151 @@
+EmployeeID,EmployeeName,Department,Team,Manager,WorkMode,JoinDate,AvailableDesks
+EMP0001,Leonard Johnson,Operations,OPE-Team1,Smith (Mgr),Office,2024-04-12,1
+EMP0002,John Allen,Sales,SAL-Team3,Watkins (Mgr),Remote,2025-04-14,1
+EMP0003,Jessica Brown,Engineering,ENG-Team1,Gomez (Mgr),Remote,2025-11-04,1
+EMP0004,Rebecca Woodward,Operations,OPE-Team1,Rodriguez (Mgr),Office,2025-12-27,1
+EMP0005,Spencer Foster,Operations,OPE-Team3,Stewart (Mgr),Office,2025-05-05,1
+EMP0006,James Green,Finance,FIN-Team1,Griffin (Mgr),Office,2023-12-03,1
+EMP0007,Christopher Castillo,Finance,FIN-Team2,Smith (Mgr),Office,2026-05-05,1
+EMP0008,Taylor Lee,Sales,SAL-Team1,Strickland (Mgr),Remote,2025-07-26,1
+EMP0009,John Schneider,Engineering,ENG-Team1,Chan (Mgr),Hybrid,2022-09-08,1
+EMP0010,Michelle Hamilton,Finance,FIN-Team3,Wilson (Mgr),Hybrid,2025-08-09,1
+EMP0011,Elizabeth Watson,Sales,SAL-Team3,Morris (Mgr),Office,2025-08-06,1
+EMP0012,Lynn Coleman,Engineering,ENG-Team3,White (Mgr),Remote,2026-05-10,1
+EMP0013,Mrs. Cassandra Collins,Engineering,ENG-Team2,Brown (Mgr),Remote,2024-02-29,1
+EMP0014,Whitney Moore,Customer Support,CUS-Team1,Avila (Mgr),Office,2025-05-06,1
+EMP0015,Kathleen Villegas,Customer Support,CUS-Team1,Hunter (Mgr),Office,2024-10-09,1
+EMP0016,Natasha Fisher,Operations,OPE-Team2,Forbes (Mgr),Office,2024-06-07,1
+EMP0017,John Lopez,Marketing,MAR-Team2,Ellis (Mgr),Hybrid,2025-05-01,1
+EMP0018,Jose Johnson,Engineering,ENG-Team1,Peterson (Mgr),Hybrid,2024-02-18,1
+EMP0019,Anthony Moreno,Customer Support,CUS-Team2,Austin (Mgr),Hybrid,2024-08-09,1
+EMP0020,Richard Johnson,Sales,SAL-Team1,Jones (Mgr),Office,2025-04-24,1
+EMP0021,Roy Pierce,HR,HR-Team1,Davis (Mgr),Hybrid,2024-07-29,1
+EMP0022,Travis Hernandez,Marketing,MAR-Team2,Santos (Mgr),Office,2024-01-15,1
+EMP0023,Stephen Vazquez,Finance,FIN-Team2,Murphy (Mgr),Office,2025-07-31,1
+EMP0024,Jeffrey Arroyo,Customer Support,CUS-Team1,Malone (Mgr),Hybrid,2024-04-22,1
+EMP0025,Charles Gomez,Operations,OPE-Team2,Miller (Mgr),Office,2025-08-05,1
+EMP0026,Denise Norton,Finance,FIN-Team1,Bryant (Mgr),Hybrid,2025-05-06,1
+EMP0027,Alejandro Taylor,HR,HR-Team1,Cole (Mgr),Office,2023-09-26,1
+EMP0028,Steven Stout,Finance,FIN-Team2,Hart (Mgr),Office,2026-01-12,1
+EMP0029,Frederick Wright,Customer Support,CUS-Team3,Smith (Mgr),Hybrid,2026-04-02,1
+EMP0030,David Vance,Finance,FIN-Team2,Stanley (Mgr),Office,2025-11-14,1
+EMP0031,Debra Dickerson,Finance,FIN-Team1,West (Mgr),Hybrid,2026-05-26,1
+EMP0032,Alejandro Johnson,Operations,OPE-Team1,Jones (Mgr),Office,2026-05-25,1
+EMP0033,Stephanie Rivers,Sales,SAL-Team3,Allen (Mgr),Office,2023-09-05,1
+EMP0034,Jerry Ellis,Engineering,ENG-Team2,Mcguire (Mgr),Remote,2023-08-31,1
+EMP0035,Arthur Phillips,Customer Support,CUS-Team1,Benton (Mgr),Remote,2024-12-17,1
+EMP0036,Susan Prince,HR,HR-Team2,Palmer (Mgr),Hybrid,2024-12-17,1
+EMP0037,Christopher Jefferson,HR,HR-Team3,Peterson (Mgr),Office,2022-11-15,1
+EMP0038,Dr. Kevin Jackson,Customer Support,CUS-Team2,Burns (Mgr),Office,2024-11-21,1
+EMP0039,Hunter Sampson,Engineering,ENG-Team2,Parks (Mgr),Remote,2025-06-23,1
+EMP0040,Jessica Fleming,Engineering,ENG-Team3,Bruce (Mgr),Hybrid,2023-12-12,1
+EMP0041,Kristopher Moore,Marketing,MAR-Team3,Morrow (Mgr),Office,2023-07-07,1
+EMP0042,David Howard,Operations,OPE-Team3,Charles (Mgr),Office,2026-06-02,1
+EMP0043,Sarah Carter,Sales,SAL-Team3,Hansen (Mgr),Office,2024-03-24,1
+EMP0044,Robert Cole,Operations,OPE-Team1,Welch (Mgr),Remote,2025-08-04,1
+EMP0045,Amanda Carpenter,Engineering,ENG-Team2,Thomas (Mgr),Hybrid,2025-12-14,1
+EMP0046,Janet Thompson,HR,HR-Team2,Williams (Mgr),Hybrid,2022-12-04,1
+EMP0047,Tanya Parker,Operations,OPE-Team3,Phillips (Mgr),Office,2025-03-27,1
+EMP0048,Shannon Johnston DDS,Finance,FIN-Team1,Wallace (Mgr),Office,2025-08-30,1
+EMP0049,Scott Newman,Operations,OPE-Team2,Gibson (Mgr),Office,2024-04-06,1
+EMP0050,Miranda Black,Customer Support,CUS-Team1,Ingram (Mgr),Office,2023-04-30,1
+EMP0051,Katrina Thomas,Engineering,ENG-Team1,Butler (Mgr),Remote,2023-11-14,1
+EMP0052,Nathan Cummings,HR,HR-Team2,Brown (Mgr),Hybrid,2023-04-17,1
+EMP0053,Denise Brown,Sales,SAL-Team1,Kent (Mgr),Remote,2023-05-04,1
+EMP0054,David Perez,Engineering,ENG-Team3,Solis (Mgr),Remote,2025-12-01,1
+EMP0055,Austin Hill,HR,HR-Team3,Davis (Mgr),Office,2026-06-30,1
+EMP0056,Brandon Thomas,HR,HR-Team1,Rogers (Mgr),Remote,2026-04-09,1
+EMP0057,Spencer Neal,Engineering,ENG-Team1,Smith (Mgr),Office,2023-10-05,1
+EMP0058,Alejandro Maddox,Operations,OPE-Team3,Patel (Mgr),Office,2026-03-13,1
+EMP0059,Robert Bolton,Finance,FIN-Team2,Graham (Mgr),Office,2023-01-31,1
+EMP0060,William Carr,Operations,OPE-Team3,Carter (Mgr),Office,2025-11-01,1
+EMP0061,Angela Lewis,HR,HR-Team3,Orozco (Mgr),Office,2026-01-04,1
+EMP0062,Mr. Timothy Butler,HR,HR-Team2,Burns (Mgr),Office,2024-09-18,1
+EMP0063,Joseph Newton,Engineering,ENG-Team1,Ward (Mgr),Remote,2023-10-13,1
+EMP0064,Aaron Rush,Sales,SAL-Team1,Crawford (Mgr),Office,2025-01-17,1
+EMP0065,Adam Kennedy,Customer Support,CUS-Team1,Dickerson (Mgr),Office,2023-10-16,1
+EMP0066,Michael Hernandez,Engineering,ENG-Team3,Carter (Mgr),Hybrid,2023-02-07,1
+EMP0067,William Carter,Engineering,ENG-Team3,Ramos (Mgr),Office,2023-01-20,1
+EMP0068,Martha Mitchell,HR,HR-Team3,Park (Mgr),Hybrid,2024-12-18,1
+EMP0069,Lisa Marshall,Sales,SAL-Team2,Leonard (Mgr),Office,2024-07-29,1
+EMP0070,Ryan Yu,HR,HR-Team3,Holmes (Mgr),Remote,2026-07-06,1
+EMP0071,Jared Marshall,Finance,FIN-Team2,Gregory (Mgr),Hybrid,2022-10-24,1
+EMP0072,Susan Herman,Finance,FIN-Team1,Brown (Mgr),Office,2023-11-25,1
+EMP0073,Daniel Herman,Operations,OPE-Team3,Barker (Mgr),Office,2023-07-31,1
+EMP0074,Mathew Jordan,Sales,SAL-Team3,Williams (Mgr),Hybrid,2026-03-05,1
+EMP0075,John Armstrong,Finance,FIN-Team2,Johnson (Mgr),Hybrid,2024-01-16,1
+EMP0076,Michael Moore,Customer Support,CUS-Team3,Jackson (Mgr),Remote,2024-02-28,1
+EMP0077,Justin Reed,Sales,SAL-Team2,Kirby (Mgr),Hybrid,2026-06-26,1
+EMP0078,Pamela Wilson,HR,HR-Team1,Fry (Mgr),Office,2026-04-13,1
+EMP0079,Brian Green,HR,HR-Team1,Wheeler (Mgr),Office,2025-05-29,1
+EMP0080,Joseph Brown,Operations,OPE-Team3,Smith (Mgr),Office,2026-01-16,1
+EMP0081,Richard Davis,Marketing,MAR-Team3,Hamilton (Mgr),Remote,2025-01-05,1
+EMP0082,Mark Hill,Finance,FIN-Team1,Jones (Mgr),Hybrid,2025-09-02,1
+EMP0083,Nathaniel Rodriguez,Customer Support,CUS-Team3,Chan (Mgr),Hybrid,2023-09-14,1
+EMP0084,Sarah Cook,Marketing,MAR-Team3,Patterson (Mgr),Office,2024-02-27,1
+EMP0085,Tiffany Pope,Finance,FIN-Team3,Valencia (Mgr),Office,2024-03-01,1
+EMP0086,Alexis Walton,Engineering,ENG-Team1,Douglas (Mgr),Hybrid,2024-01-30,1
+EMP0087,Darren Austin,Marketing,MAR-Team1,Kerr (Mgr),Remote,2025-10-20,1
+EMP0088,Michael Lyons,Finance,FIN-Team2,Torres (Mgr),Hybrid,2025-01-22,1
+EMP0089,Sheila Mckee,HR,HR-Team1,Monroe (Mgr),Hybrid,2023-11-04,1
+EMP0090,Hunter Shields,Sales,SAL-Team2,Miller (Mgr),Office,2023-04-30,1
+EMP0091,James Hughes,Customer Support,CUS-Team2,Bautista (Mgr),Office,2025-07-10,1
+EMP0092,Lauren Austin,Engineering,ENG-Team1,Beck (Mgr),Remote,2022-08-29,1
+EMP0093,Samuel Webster,Finance,FIN-Team1,Walker (Mgr),Hybrid,2025-04-05,1
+EMP0094,Mrs. Julia Howell,Sales,SAL-Team3,Jensen (Mgr),Hybrid,2024-02-03,1
+EMP0095,Mark Morris,HR,HR-Team1,Parker (Mgr),Hybrid,2026-05-05,1
+EMP0096,Ian Benson DDS,Customer Support,CUS-Team3,Gibson (Mgr),Hybrid,2023-12-01,1
+EMP0097,Gilbert Rivas,Customer Support,CUS-Team1,Anderson (Mgr),Hybrid,2025-02-05,1
+EMP0098,Lauren Patterson,Engineering,ENG-Team3,Cross (Mgr),Hybrid,2024-05-05,1
+EMP0099,Amy Hughes,HR,HR-Team3,Cortez (Mgr),Office,2026-03-23,1
+EMP0100,Mark Thomas,Engineering,ENG-Team2,Jones (Mgr),Office,2025-05-07,1
+EMP0101,Julie Elliott,Finance,FIN-Team3,Mata (Mgr),Office,2024-02-28,1
+EMP0102,Lori Collier,HR,HR-Team1,Simon (Mgr),Hybrid,2024-04-12,1
+EMP0103,Jonathan Nelson,Finance,FIN-Team3,Robinson (Mgr),Office,2023-12-15,1
+EMP0104,Michael Simmons,Operations,OPE-Team1,Lee (Mgr),Office,2025-10-11,1
+EMP0105,Cody Hicks,Operations,OPE-Team2,Luna (Mgr),Remote,2024-07-27,1
+EMP0106,Patricia Sawyer,Operations,OPE-Team3,Munoz (Mgr),Office,2024-02-12,1
+EMP0107,Mark Cruz,Marketing,MAR-Team2,Smith (Mgr),Hybrid,2025-04-17,1
+EMP0108,Carrie Miller,Finance,FIN-Team2,Rodriguez (Mgr),Hybrid,2023-11-07,1
+EMP0109,Alisha Phillips,Sales,SAL-Team1,Mitchell (Mgr),Office,2026-01-18,1
+EMP0110,Terry Vega,Engineering,ENG-Team1,Walker (Mgr),Office,2022-09-28,1
+EMP0111,Jamie Burns,Marketing,MAR-Team1,Gilbert (Mgr),Hybrid,2024-08-03,1
+EMP0112,Ryan Gould,Finance,FIN-Team3,Ramirez (Mgr),Office,2024-03-08,1
+EMP0113,Erik Harris,Engineering,ENG-Team3,Gray (Mgr),Remote,2024-11-16,1
+EMP0114,Melissa Atkinson,Sales,SAL-Team1,Hardy (Mgr),Hybrid,2025-08-24,1
+EMP0115,Travis Morrow,Operations,OPE-Team3,Peterson (Mgr),Office,2026-03-03,1
+EMP0116,Brittany Alexander,Sales,SAL-Team1,Bennett (Mgr),Remote,2025-07-04,1
+EMP0117,Janice Zhang,Sales,SAL-Team2,Alexander (Mgr),Hybrid,2024-08-07,1
+EMP0118,Caitlin Mckee,Sales,SAL-Team3,Jackson (Mgr),Office,2024-04-04,1
+EMP0119,Dean Webb,Engineering,ENG-Team2,Mason (Mgr),Remote,2025-10-14,1
+EMP0120,James Wright,Engineering,ENG-Team3,Kim (Mgr),Hybrid,2023-04-15,1
+EMP0121,Dawn Lopez,Engineering,ENG-Team3,Edwards (Mgr),Remote,2022-10-01,1
+EMP0122,John Cooper,Engineering,ENG-Team2,Mckinney (Mgr),Remote,2023-10-29,1
+EMP0123,Matthew Mcmahon,Engineering,ENG-Team1,White (Mgr),Hybrid,2022-11-20,1
+EMP0124,Jennifer Stephens,Sales,SAL-Team3,Booth (Mgr),Office,2024-01-29,1
+EMP0125,Felicia Robinson,HR,HR-Team2,Clayton (Mgr),Office,2026-07-27,1
+EMP0126,Melissa Johnson,HR,HR-Team2,Ramos (Mgr),Office,2024-05-02,1
+EMP0127,Jacob Allen,HR,HR-Team3,Torres (Mgr),Hybrid,2024-01-23,1
+EMP0128,Garrett Robinson,Sales,SAL-Team3,Johnston (Mgr),Remote,2023-02-24,1
+EMP0129,Brittany Brown,Sales,SAL-Team2,Glover (Mgr),Office,2026-06-08,1
+EMP0130,Wayne Howard,Operations,OPE-Team2,Webster (Mgr),Office,2023-03-16,1
+EMP0131,Tanner Berger,Customer Support,CUS-Team1,Hart (Mgr),Hybrid,2026-06-19,1
+EMP0132,Jessica Wright,Engineering,ENG-Team1,Holland (Mgr),Hybrid,2026-05-12,1
+EMP0133,Eric Smith,Engineering,ENG-Team3,Bailey (Mgr),Office,2025-11-30,1
+EMP0134,John Richards,HR,HR-Team1,Oconnell (Mgr),Office,2024-03-19,1
+EMP0135,John Lowe,HR,HR-Team1,Gibbs (Mgr),Remote,2025-10-23,1
+EMP0136,Robert Moore,HR,HR-Team1,Bell (Mgr),Office,2024-05-04,1
+EMP0137,Ryan Mercer,Customer Support,CUS-Team1,Williams (Mgr),Hybrid,2024-11-12,1
+EMP0138,Dr. Robert Hughes,HR,HR-Team3,Cox (Mgr),Hybrid,2023-08-27,1
+EMP0139,Carrie Villanueva,Sales,SAL-Team1,Guerrero (Mgr),Office,2022-11-23,1
+EMP0140,Robert Jackson,Operations,OPE-Team3,Larson (Mgr),Remote,2026-05-20,1
+EMP0141,Lauren Hensley,Sales,SAL-Team1,Mullen (Mgr),Remote,2025-11-17,1
+EMP0142,Tim Weeks,HR,HR-Team2,Reed (Mgr),Office,2024-12-23,1
+EMP0143,Cheryl Jackson,HR,HR-Team1,Howe (Mgr),Office,2023-05-24,1
+EMP0144,Gregory Miller,Customer Support,CUS-Team2,Hunter (Mgr),Hybrid,2025-03-24,1
+EMP0145,Lisa Wilson,Sales,SAL-Team1,Vaughn (Mgr),Office,2025-11-16,1
+EMP0146,Carly Cook,HR,HR-Team1,Morris (Mgr),Office,2024-12-10,1
+EMP0147,Ronald Thomas,HR,HR-Team2,Smith (Mgr),Hybrid,2024-01-10,1
+EMP0148,Stacey Santana,Customer Support,CUS-Team2,Walker (Mgr),Hybrid,2026-03-13,1
+EMP0149,Jacqueline Cardenas,Marketing,MAR-Team2,Henderson (Mgr),Office,2024-04-12,1
+EMP0150,Manuel Gibson,Operations,OPE-Team3,Roberson (Mgr),Office,2024-03-12,1
