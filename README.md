@@ -1,4 +1,4 @@
-📊 Employee Productivity & Workspace Utilization Analytics Dashboard
+##📊 Employee Productivity & Workspace Utilization Analytics Dashboard
 Python · SQL · Power BI · DAX · Power Query
 
 This project presents an interactive Workspace Utilization Analytics Dashboard developed using Power BI to analyze employee desk-booking behavior, attendance patterns, and productivity across Office, Hybrid, and Remote work modes.
