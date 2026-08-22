@@ -10,7 +10,7 @@ It enables HR and Facilities teams to identify underutilized office space, compa
 
 # 📸 Dashboard Preview
 
-![Dashboard Preview](dashboard-preview.png)
+![image alt](dashboard-preview.png)
 
 *Interactive Power BI dashboard showing desk utilization trends, work-mode comparison, department-wise breakdown, and productivity metrics.*
 
